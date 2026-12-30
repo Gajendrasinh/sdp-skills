@@ -6,7 +6,46 @@ Install them once for yourself, or add them to a project so your whole team gets
 
 > For any team, industry or tech stack. The skills support security and compliance work but do not certify it.
 
-**Contents:** [Skills](#the-skills) · [Install](#install) · [Check it works](#check-it-works) · [User guide](#user-guide) · [Update](#update) · [Uninstall](#uninstall) · [Troubleshooting](#troubleshooting) · [Customise](#customise) · [About the content](#about-the-content)
+**Contents:** [Demo](#see-it-in-action) · [Problems it solves](#what-problems-does-it-solve) · [Skills](#the-skills) · [Install](#install) · [Check it works](#check-it-works) · [User guide](#user-guide) · [Update](#update) · [Uninstall](#uninstall) · [Troubleshooting](#troubleshooting) · [Customise](#customise) · [About the content](#about-the-content)
+
+## See it in action
+
+![Terminal demo in four steps: install the skills with npx, type /sdp to pick a stage, write a user story with sdp-planning, and check release readiness with sdp-delivery](media/demo.gif)
+
+*Illustrated demo. Answers are shortened, and yours will differ.*
+
+**Try it yourself:**
+
+1. Install: `npx --allow-git=root github:Gajendrasinh/sdp-skills install --user`
+2. Start the tool in your project: `claude`
+3. Ask: `/sdp-guide which stage should I start with?`
+
+## What problems does it solve?
+
+| Problem | How the skills help | Skill |
+|---|---|---|
+| **The team builds the wrong thing.** Goals are vague and users are asked too late | Agree goals, non-goals and success measures first, and plan early user testing | `sdp-planning` |
+| **Stories are unclear,** so work is rejected or redone | Write small stories with testable acceptance criteria, and ask about gaps | `sdp-planning` |
+| **Nobody remembers why** a technical choice was made | Record decisions, options and consequences next to the code | `sdp-design` |
+| **The architecture becomes tangled** and slow to change | Set clear boundaries and add automated checks that protect them | `sdp-design` |
+| **AI writes code quickly but skips the discipline** | Work test-first, in small steps, following your project's conventions | `sdp-development` |
+| **Reviews are slow or miss real problems** | Review the change first, with serious issues at the top | `sdp-development` |
+| **Security is checked at the end,** when fixes cost most | Bring threats, secure coding and scans in from the start | `sdp-design`, `sdp-development`, `sdp-delivery` |
+| **Releases are stressful** and "done" means different things | Agree a definition of done, and get a ready or not ready answer with evidence | `sdp-delivery` |
+| **Users notice outages before the team does** | Plan monitoring, alerts, runbooks and tested backups before go-live | `sdp-operation` |
+| **The same problems return** every sprint | Turn retrospectives into a few owned actions, and follow them up | `sdp-reflection` |
+| **Every project works differently,** and new people struggle to start | Share the same steps, checklists and templates in every project | All |
+
+### Who it is for
+
+- **Developers** who want AI help that follows good engineering practice
+- **Tech leads** who want consistent decisions, reviews and releases
+- **Product owners** who need clear stories and honest release checks
+- **Small teams** without a specialist for every stage
+
+### What it does not do
+
+It does not replace your team, talk to your users, approve code, accept risks or certify compliance. It prepares the work so that people can decide faster.
 
 ## The skills
 

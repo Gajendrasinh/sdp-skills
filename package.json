@@ -1,6 +1,6 @@
 {
   "name": "sdp-skills",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "AI agent skills for every stage of software delivery: planning, design, development, delivery, operation and reflection",
   "keywords": ["skills", "ai-agent", "software-delivery", "devops", "agile"],
   "homepage": "https://github.com/Gajendrasinh/sdp-skills#readme",
